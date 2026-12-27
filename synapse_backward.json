@@ -6,13 +6,13 @@
         "node_index": 1,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/monad",
-        "generation_epoch": 228
+        "generation_epoch": 229
     },
-    "generation_epoch": 228,
-    "timestamp": 1798393165,
+    "generation_epoch": 229,
+    "timestamp": 1798413857,
     "gradients_for_eye": [
-        0.0014,
-        -0.0011
+        0.0015,
+        -0.0012
     ],
     "super_xor_masks": {
         "100048777766367/retina": [
@@ -21,23 +21,11 @@
             1761.021,
             48880.0492
         ],
-        "100048777766367/cochlea": [
-            58117.1122,
-            8628.5447,
-            50664.6559,
-            51422.015
-        ],
         "100048777766367/tactile": [
             41374.1604,
             30483.0976,
             12753.7691,
             35771.4442
-        ],
-        "100048777766367/olfactory": [
-            37851.6198,
-            41220.6519,
-            54282.7819,
-            64970.7108
         ],
         "100048777766367/seed": [
             56656.6141,
@@ -53,5 +41,5 @@
         "100048777766367/olfactory",
         "100048777766367/seed"
     ],
-    "quantum_cid": "6ec49574fadfda10ba3f74b05ffa85e4c7a89b8a11696f6c4e9393a399d751aaa2e7491d62c197aeaf9a0fb0db26051f1d39d74da0d1b5ca3050e9e49b2f10c3"
+    "quantum_cid": "0491792376503753d5f23b08d27a908f87c7d919cb84d9e4bbe5e5bc933c217073328cd14d38d7320d697edda97000bf7c1a289a322a2ad15c13c0835c17f79c"
 }
